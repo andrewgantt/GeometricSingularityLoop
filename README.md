@@ -1,3 +1,4 @@
+[![Preprint DOI](https://shields.io.XXXXXXX-blue)](https://doi.org.XXXXXXX)
 # Geometric Singularity Loop — Lean 4 Formalization Suite
 
 - **Author:** Andrew Gantt
