@@ -1,0 +1,31 @@
+import GeometricSingularityLoop.ParametricSingularityLoop
+import GeometricSingularityLoop.UnifiedSingularityLoopRH
+import GeometricSingularityLoop.WeilPositivityEquivalence
+import GeometricSingularityLoop.ZetaFunctionalBridge
+import GeometricSingularityLoop.LoopMellinTransform
+import GeometricSingularityLoop.EulerProductBridge
+import GeometricSingularityLoop.ExplicitWeilDistribution
+import GeometricSingularityLoop.GlobalEulerProduct
+import GeometricSingularityLoop.ArchimedeanTraceBridge
+import GeometricSingularityLoop.ExplicitArchimedeanIntegral
+import GeometricSingularityLoop.ExplicitWeilMaster
+import GeometricSingularityLoop.ZetaAnalyticityBridge
+import GeometricSingularityLoop.GuinandWeilContour
+import GeometricSingularityLoop.ResidueExplicitFormula
+import GeometricSingularityLoop.MellinInversionBridge
+import GeometricSingularityLoop.LiPositivityCriterion
+import GeometricSingularityLoop.LiHigherOrderBounds
+import GeometricSingularityLoop.LiThirdOrderBounds
+import GeometricSingularityLoop.LiCriticalLineGeometry
+import GeometricSingularityLoop.LiConverseGeometry
+import GeometricSingularityLoop.NonlocalGramKernel
+import GeometricSingularityLoop.WeilConvolutionBridge
+import GeometricSingularityLoop.CompetitiveConjectureMaster
+
+/-!
+# Master Root Library (`GeometricSingularityLoop.lean`)
+
+- **Author:** Andrew Gantt
+- **Companion Preprint:** PREPRINT-2026-GSL-01 (v1.2.0)
+- **Verification Standard:** Lean 4 (`v4.37.0-rc2`) + Mathlib (`sorry`-free, zero custom axioms)
+-/

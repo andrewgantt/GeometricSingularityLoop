@@ -1,0 +1,31 @@
+name: Lean 4 CI Verification
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+jobs:
+  build-and-verify:
+    name: Lake Build & Sorry Audit (Lean v4.37.0-rc2)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Install Elan & Lean Toolchain
+        uses: leanprover/lean-action@v1
+        with:
+          use-github-cache: true
+
+      - name: Audit Zero Sorrys Across All Modules
+        run: |
+          if grep -rnw "GeometricSingularityLoop/" -e "sorry"; then
+            echo "ERROR: Found 'sorry' in Lean source files!"
+            exit 1
+          else
+            echo "SUCCESS: Zero 'sorry's verified across all modules."
+          fi

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Geometric Singularity Loop: Lean 4 Formalization of Critical-Line Symmetry, Explicit Weil Functionals, and Li Positivity Bounds"
+message: "If you use this Lean 4 formalization or companion preprint in your research, please cite it as below."
+type: software
+authors:
+  - family-names: "Gantt"
+    given-names: "Andrew"
+version: "1.2.0"
+date-released: "2026-12-11"
+identifier: "PREPRINT-2026-GSL-01"
+license: "MIT"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "Riemann Hypothesis"
+  - "Weil Positivity"
+  - "Li's Criterion"
+  - "Formal Verification"
+  - "Analytic Number Theory"
