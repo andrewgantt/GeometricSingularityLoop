@@ -1,3 +1,4 @@
+[![Preprint DOI](https://img.shields.io/badge/Preprint%20DOI-10.5281%2Fzenodo.25118480-blue)](https://doi.org/10.5281/zenodo.25118480)
 [![Preprint DOI](https://shields.io.XXXXXXX-blue)](https://doi.org.XXXXXXX)
 # Geometric Singularity Loop — Lean 4 Formalization Suite
 
