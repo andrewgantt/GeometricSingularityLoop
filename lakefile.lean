@@ -8,7 +8,7 @@ package «GeometricSingularityLoop» where
   ]
 
 require mathlib from git
-  "https://github.com" @ "v4.37.0-rc2"
+  "https://github.com/leanprover-community/mathlib4.git" @ "v4.37.0-rc2"
 
 @[default_target]
 lean_lib «GeometricSingularityLoop» where
